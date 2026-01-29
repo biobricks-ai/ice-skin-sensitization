@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "ice-skin-sensitization",
+  "schema:description": "The NTP ICE Skin Sensitization Reference List (LLNA) is a curated dataset provided by the National Toxicology Program (NTP) Interagency Center for the Evaluation of Alternative Toxicological Methods (NICEATM). It serves as a high-quality reference for evaluating non-animal defined approaches (DAs) for skin sensitization. The dataset focuses on the Local Lymph Node Assay (LLNA), an in vivo method for assessing the skin sensitization potential of chemicals. \n\nThe data includes:\n- Chemical identifiers: CAS Registry Number (CAS RN), Chemical Name, and SMILES strings.\n- Experimental Outcomes: LLNA hazard classifications (Sensitizer/Non-sensitizer) and potency values (e.g., EC3, the estimated concentration inducing a stimulation index of 3).\n\nThis dataset is particularly useful for developing and validating QSAR models, read-across approaches, and other alternative testing strategies for regulatory toxicology. The data is aggregated from reliable sources and curated to support the OECD Guideline 497 on Defined Approaches for Skin Sensitization.",
+  "schema:keywords": ["toxicology", "skin sensitization", "LLNA", "NICEATM", "alternative methods", "chemical safety", "QSAR"],
+  "dcterms:license": "https://ice.ntp.niehs.nih.gov/about",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

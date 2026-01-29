@@ -1,0 +1,68 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "casrn",
+          "titles": "CAS Registry Number",
+          "dc:description": "Unique identifier for the chemical substance.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+          "name": "curatedname",
+          "titles": "Curated Chemical Name",
+          "dc:description": "Curated name of the chemical.",
+          "datatype": "string"
+        },
+        {
+          "name": "smiles",
+          "titles": "Canonical SMILES",
+          "dc:description": "Canonical Simplified Molecular Input Line Entry System (SMILES) string generated from source.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018",
+          "required": true
+        },
+        {
+          "name": "qsar_ready_smiles",
+          "titles": "QSAR Ready SMILES",
+          "dc:description": "SMILES string processed to be ready for QSAR modeling.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "original_inchikey",
+          "titles": "Original InChIKey",
+          "dc:description": "International Chemical Identifier Key.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "llna_binary_hazard_reference_classification",
+          "titles": "LLNA Binary Hazard Classification",
+          "dc:description": "Binary classification of skin sensitization potential based on LLNA (e.g., Sensitizer, Non-sensitizer).",
+          "datatype": "string",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "llna_potency_reference_subcategorization",
+          "titles": "LLNA Potency Subcategorization",
+          "dc:description": "Potency subcategorization based on LLNA results (e.g., 1A, 1B, NC).",
+          "datatype": "string",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "reference",
+          "titles": "Reference",
+          "dc:description": "Source reference for the data point.",
+          "datatype": "string"
+        }
+      ],
+      "primaryKey": "casrn",
+      "aboutUrl": "http://biobricks.ai/ice-skin-sensitization/{casrn}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

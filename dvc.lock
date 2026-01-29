@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: e56fad82dbfc83ba3e11e8b22a8703a6
+      size: 524
+    outs:
+    - path: download/source.xlsx
+      hash: md5
+      md5: 46d260d05e5a6ff49ebb442ab8c31fb4
+      size: 30182
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/source.xlsx
+      hash: md5
+      md5: 46d260d05e5a6ff49ebb442ab8c31fb4
+      size: 30182
+    - path: stages/02_build.py
+      hash: md5
+      md5: 9b7435547711c7df288c3b0dfb0f5b2c
+      size: 2667
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 90f09b9266ea56002e81a6850c5cc4bf
+      size: 26124
