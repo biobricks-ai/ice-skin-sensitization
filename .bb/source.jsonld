@@ -1,0 +1,40 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/ice-skin-sensitization",
+  "dcterms:title": "NTP ICE OECD Defined Approach to Skin Sensitization LLNA Reference List",
+  "dcterms:description": "A curated skin-sensitization reference list (Local Lymph Node Assay, LLNA) supporting OECD Guideline 497 defined approaches, distributed by the NTP Interagency Center for the Evaluation of Alternative Toxicological Methods (NICEATM) through the Integrated Chemical Environment (ICE) at NIEHS/NTP. The brick downloads the single Excel file 'OECD Defined Approach to Skin Sensitization LLNA (R).xlsx' from ice.ntp.niehs.nih.gov and builds it into a parquet table of CAS RN, chemical name, SMILES, LLNA hazard call and potency (e.g. EC3).",
+  "dcterms:license": "https://www.usa.gov/government-works",
+  "biobricks:licenseName": "US Government Work",
+  "biobricks:licenseClass": "open",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://ice.ntp.niehs.nih.gov/downloads/casreferencelists/OECD%20Defined%20Approach%20to%20Skin%20Sensitization%20LLNA%20(R).xlsx\"",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld",
+      "quote": "The NTP ICE Skin Sensitization Reference List (LLNA) is a curated dataset provided by the National Toxicology Program (NTP) Interagency Center for the Evaluation of Alternative Toxicological Methods (NICEATM). ... \"dcterms:license\": \"https://ice.ntp.niehs.nih.gov/about\"",
+      "confidence": "medium"
+    },
+    {
+      "source": "https://ice.ntp.niehs.nih.gov/ (NIEHS/NTP federal domain)",
+      "quote": "ICE (Integrated Chemical Environment) is a resource of NICEATM within the US National Toxicology Program at NIEHS, a US federal agency; works of the US Government are not subject to domestic copyright (17 U.S.C. 105).",
+      "confidence": "low"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by biobricks-license-annotator (Claude Opus 4.8). The download URL is on the NIEHS/NTP federal domain ice.ntp.niehs.nih.gov and the data is a NICEATM/NTP (US federal) product, so it is treated as a US Government Work (public domain, open, commercial use permitted). The ICE 'about' terms page (https://ice.ntp.niehs.nih.gov/about) is a JavaScript SPA and could not be machine-read to confirm any citation-request or disclaimer; HUMAN REVIEWER should open it to verify there is no attribution/citation condition or third-party-data caveat, since ICE aggregates values from the published literature. Class open is based on the federal-agency origin (low direct confidence on the exact terms text).",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://ice.ntp.niehs.nih.gov/about",
+      "dcterms:title": "Integrated Chemical Environment (ICE) - OECD Defined Approach to Skin Sensitization LLNA reference list",
+      "dcterms:license": "https://www.usa.gov/government-works",
+      "dcat:downloadURL": "https://ice.ntp.niehs.nih.gov/downloads/casreferencelists/OECD%20Defined%20Approach%20to%20Skin%20Sensitization%20LLNA%20(R).xlsx",
+      "dcterms:publisher": "NICEATM / National Toxicology Program (NTP), NIEHS"
+    }
+  ]
+}
